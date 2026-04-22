@@ -1,0 +1,24 @@
+<h2>Lost & Found Dashboard</h2>
+
+<input type="text" id="search" placeholder="Search item">
+<button onclick="search()">Search</button>
+
+<h3>Add Item</h3>
+
+<input type="text" id="name" placeholder="Item name"><br>
+<input type="text" id="description" placeholder="Description"><br>
+<input type="text" id="location" placeholder="Location"><br>
+
+<select id="type">
+  <option value="lost">Lost</option>
+  <option value="found">Found</option>
+</select><br>
+
+<input type="file" id="image"><br>
+
+<button onclick="addItem()">Add Item</button>
+
+<h3>Items</h3>
+<div id="items"></div>
+
+<script src="script.js"></script>
